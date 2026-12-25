@@ -6,7 +6,7 @@
 
 **Android (APK) & Windows (PC EXE) Yazılım Geliştirici / Software Developer**
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-yusufkenanalp2025-design-181717?style=for-the-badge&logo=github)](https://github.com/yusufkenanalp2025-design)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-yusufkenanalp2025--design-181717?style=for-the-badge&logo=github)](https://github.com/yusufkenanalp2025-design)
 [![Email](https://img.shields.io/badge/Email-yusufkenanalp2025%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yusufkenanalp2025@gmail.com)
 ![Location](https://img.shields.io/badge/Konum-T%C3%BCrkiye-E30A17?style=for-the-badge)
 
